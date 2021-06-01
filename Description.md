@@ -62,10 +62,9 @@
 
 Пример приложения:
 
-![picture 1](./images/app.png)  
-![picture 2](./images/app-sidebar.png)  
-![picture 3](./images/app-component.png)
-
+<img width="1680" alt="app" src="https://user-images.githubusercontent.com/49306903/120373372-f44d2b80-c320-11eb-869c-c6ea7a9da3a2.png">
+<img width="1680" alt="app-sidebar" src="https://user-images.githubusercontent.com/49306903/120373369-f3b49500-c320-11eb-8140-965676064d49.png">
+<img width="1680" alt="app-component" src="https://user-images.githubusercontent.com/49306903/120373367-f0210e00-c320-11eb-8e8c-f79618ca1def.png">
 ---
 
 Как в единственном `Angular` веб приложении запускать разные наборы компонентов?
